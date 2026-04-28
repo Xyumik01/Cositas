@@ -1,2 +1,2 @@
-# Cositas
+# Practicas
 practicas simples
